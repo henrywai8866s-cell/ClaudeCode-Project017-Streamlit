@@ -1,0 +1,51 @@
+Customer ID,Company Name,Industry,Tier,Account Owner,Contract Value,Contract End Date,Health Score,Last Activity Date,Open Tickets,NPS Score,Region
+C001,Acme Corporation,Manufacturing,Gold,Sarah Chen,250000,2025-12-31,9,2026-03-10,0,85,North America
+C002,TechVenture Inc,SaaS,Gold,Michael Rodriguez,185000,2025-09-15,8,2026-03-08,2,82,North America
+C003,Global Analytics Ltd,Financial Services,Gold,Jennifer Kumar,220000,2026-06-30,9,2026-03-12,1,88,Europe
+C004,DataFlow Systems,Technology,Silver,Robert Johnson,95000,2025-08-20,7,2026-03-05,4,72,North America
+C005,Enterprise Solutions Group,Consulting,Gold,Amanda Walsh,280000,2026-03-31,8,2026-03-11,3,79,North America
+C006,Cloud Dynamics Corp,Cloud Infrastructure,Gold,David Park,210000,2025-11-30,9,2026-03-12,0,86,Europe
+C007,Innovation Labs EU,SaaS,Silver,Sofia Bergstrom,120000,2025-10-15,8,2026-03-09,1,81,Europe
+C008,Pacific Trading Co,Retail,Silver,James Wilson,65000,2025-07-31,6,2026-02-28,5,65,Asia Pacific
+C009,Quantum Analytics,Financial Technology,Gold,Michelle Chen,195000,2026-01-20,7,2026-03-07,6,68,North America
+C010,RegionalBank Systems,Banking,Silver,Luis Garcia,110000,2025-12-15,8,2026-03-11,2,78,Latin America
+C011,Digital Commerce Solutions,E-commerce,Silver,Karen Thompson,98000,2025-09-30,7,2026-03-04,3,71,North America
+C012,Asia Tech Ventures,Technology,Bronze,Wei Liu,45000,2026-04-30,5,2026-03-01,8,58,Asia Pacific
+C013,European Insurance Partners,Insurance,Gold,Klaus Mueller,240000,2026-05-15,8,2026-03-10,1,80,Europe
+C014,Midwest Manufacturing Co,Manufacturing,Silver,John Smith,88000,2025-06-30,6,2026-02-25,7,61,North America
+C015,LatAm Financial Group,Financial Services,Silver,Diego Rodriguez,115000,2026-02-28,7,2026-03-09,2,74,Latin America
+C016,Smart Logistics Inc,Logistics,Gold,Patricia O'Brien,178000,2026-08-31,9,2026-03-12,0,89,North America
+C017,MediaNet Broadcasting,Media,Silver,Alex Kowalski,87000,2025-11-15,7,2026-03-03,4,69,Europe
+C018,Pacific Growth Partners,Consulting,Bronze,Nina Patel,32000,2025-05-30,4,2026-01-15,12,42,Asia Pacific
+C019,Energy Solutions Global,Energy,Gold,Robert Wallace,215000,2026-07-31,8,2026-03-11,1,83,Europe
+C020,Tech Startup Accelerator,Venture Capital,Silver,Susan Hayes,92000,2025-12-31,8,2026-03-10,2,77,North America
+C021,Retail Analytics Plus,Retail,Silver,Monica Silva,76000,2025-04-15,5,2026-02-20,9,59,Latin America
+C022,Cloud Networks APAC,Telecom,Gold,Andrew Chen,205000,2026-04-15,9,2026-03-12,1,87,Asia Pacific
+C023,Financial Insights Corp,Financial Services,Bronze,George Martinez,38000,2025-08-31,5,2026-02-28,10,51,North America
+C024,Nordic Tech Solutions,Software,Gold,Ingrid Johansson,172000,2026-01-31,8,2026-03-09,2,84,Europe
+C025,Brazilian Commerce Ltd,Retail,Bronze,Mariana Costa,28000,2025-03-31,4,2026-01-10,11,38,Latin America
+C026,Australian Services Group,Professional Services,Silver,Emma Thompson,102000,2025-10-31,7,2026-03-08,3,75,Asia Pacific
+C027,Enterprise Security Plus,Cybersecurity,Gold,Frank Wilson,198000,2026-09-30,9,2026-03-12,0,91,North America
+C028,Asia Manufacturing Hub,Manufacturing,Silver,Yuki Tanaka,94000,2025-07-15,6,2026-02-22,6,63,Asia Pacific
+C029,Southern Commerce Corp,E-commerce,Bronze,Carlos Mendez,35000,2025-02-28,3,2026-01-05,14,35,Latin America
+C030,Nordic Financial Services,Banking,Gold,Erik Svensson,225000,2026-06-15,8,2026-03-11,1,82,Europe
+C031,GrowthStage Ventures,Startup,Silver,Thomas Brown,81000,2025-11-30,7,2026-03-05,2,76,North America
+C032,Premium Analytics EU,Consulting,Gold,Sophie Laurent,188000,2026-03-15,9,2026-03-12,1,86,Europe
+C033,Pacific Tech Innovations,Software,Bronze,Lisa Wong,42000,2025-06-30,5,2026-02-01,7,56,Asia Pacific
+C034,Mexican Enterprise Solutions,Business Services,Bronze,Antonio Reyes,41000,2025-09-15,6,2026-03-02,5,64,Latin America
+C035,Global Supply Chain Corp,Logistics,Gold,Margaret Chen,216000,2026-05-31,8,2026-03-11,2,81,North America
+C036,Scandinavian Tech Group,Technology,Gold,Johan Bergman,197000,2026-02-28,9,2026-03-12,0,88,Europe
+C037,Eastern Analytics Platform,Data Analytics,Silver,Raj Patel,106000,2025-12-31,8,2026-03-10,1,79,Asia Pacific
+C038,Caribbean Services Ltd,Professional Services,Bronze,Miguel Santos,36000,2025-08-31,4,2026-01-20,9,48,Latin America
+C039,Fortune 100 Financial,Banking,Gold,Victoria Harrison,310000,2026-12-31,9,2026-03-12,0,92,North America
+C040,European Innovations Ltd,SaaS,Gold,Friedrich Neumann,203000,2026-04-30,8,2026-03-11,3,80,Europe
+C041,Asian Growth Partners,Venture Capital,Silver,Asha Sharma,99000,2025-10-15,7,2026-03-01,4,68,Asia Pacific
+C042,Central American Commerce,Retail,Bronze,Lucia Flores,31000,2025-01-31,2,2025-12-15,15,28,Latin America
+C043,Enterprise Tech Solutions,Technology Consulting,Gold,Christopher Lee,189000,2026-07-15,8,2026-03-10,2,83,North America
+C044,UK Digital Transformation,Consulting,Gold,Margaret Brown,211000,2026-08-31,9,2026-03-12,0,87,Europe
+C045,Southeast Asia Operations,Operations,Silver,Nguyen Duc Hung,78000,2025-09-30,6,2026-02-28,6,62,Asia Pacific
+C046,Latin American Banking,Financial Services,Silver,Roberto Santos,121000,2026-01-15,7,2026-03-09,3,73,Latin America
+C047,Strategic Analytics North America,Research,Gold,Elizabeth Moore,174000,2026-02-15,8,2026-03-11,1,82,North America
+C048,French Enterprise Tech,Software,Gold,Jean-Pierre Durand,191000,2026-05-31,9,2026-03-12,0,89,Europe
+C049,Emerging Markets Analytics,Data Services,Bronze,Khan Abdul,29000,2025-04-30,3,2026-01-08,13,32,Asia Pacific
+C050,South America Growth,Consulting,Silver,Isabella Mendez,87000,2025-11-15,6,2026-02-26,7,59,Latin America
